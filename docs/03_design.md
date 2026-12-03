@@ -1,18 +1,11 @@
 # Design
-
-## Sitemap and wireframes
-
-## UML diagrams
-
-## Architecture and page structure
-
-## Navigation
-
-## Language switching
-
-## Storage
-
-## Design decisions and trade-offs
-
-## Reused components
-
+Single-page static HTML/CSS/JavaScript. content.js contains three parallel dictionaries; app.js renders text using textContent and native DOM elements. styles.css owns appearance. No backend or build pipeline; src maps directly to InfinityFree htdocs.
+Navigation: anchor links preserve document context. Language controls remain visible on mobile; no hidden menu required. Switching updates html lang, title, description, content and button state without changing the URL hash. Preference stored in localStorage with guarded access; RU is fallback.
+## Decisions and trade-offs
+1. Buildless static site: simple deployment and small attack surface; no private areas or server processing.
+2. Single-page layout: fast exploration and shared language state; longer scrolling than separate pages.
+3. Dictionary rendering: translations separated from presentation; JavaScript required for switching, with meaningful RU fallback content in HTML.
+4. CSS night-window illustration: original lo-fi atmosphere without external assets; supplied portrait remains pending a local file.
+## Visual direction
+Deep plum background, lavender typography accents, amber lighting, editorial headings, generous spacing, grid-based desktop layout collapsing on mobile. Reduced-motion preference respected.
+Sources: diagrams/sequence.mmd, components.mmd, sitemap.mmd and wireframes.svg. No third-party components.

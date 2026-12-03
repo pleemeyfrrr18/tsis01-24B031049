@@ -1,0 +1,8 @@
+classDiagram
+ class PortfolioPage { semanticSections }
+ class LocaleContent { kk; ru; en }
+ class LanguageController { render(locale) }
+ class StyleSheet { responsiveLayout }
+ PortfolioPage --> LanguageController
+ LanguageController --> LocaleContent
+ PortfolioPage --> StyleSheet

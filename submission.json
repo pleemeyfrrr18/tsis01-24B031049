@@ -1,11 +1,11 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
+  "student_id": "24B031049",
+  "full_name": "???????????? ?????",
+  "group": "??????? 16:00?19:00",
   "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "repo_url": "https://github.com/pleemeyfrrr18/tsis01-24B031049",
   "release_tag": "v1.0",
-  "vibe_platform": "",
+  "vibe_platform": "Codex",
   "vibe_project_url": "",
   "languages": [
     "kk",
@@ -13,5 +13,7 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Iteration 1 prototype; hosting, human testing and final submission pending"
+  ]
 }

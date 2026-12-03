@@ -1,1 +1,32 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Switch between kk ru en without losing the current section,high,1
+FR-02,FR,,Show introduction and education including KBTU major and school,high,1
+FR-03,FR,,Show completed subjects,high,1
+FR-04,FR,,Show hobbies and activities,high,1
+FR-05,FR,,Describe Extella and the email agent using confirmed claims,high,1
+FR-06,FR,,Show future study and internship plans,high,1
+FR-07,FR,,Provide email and GitHub contact links,high,1
+FR-08,FR,,Show a privacy statement and navigate to all eight sections,high,1
+NFR-01,NFR,,At 375px width no horizontal scrolling; layout works on desktop,high,2
+NFR-02,NFR,,All interactive elements work by keyboard with visible focus and a skip link,high,2
+NFR-03,NFR,,Use semantic landmarks and meaningful headings and translated page metadata,high,2
+NFR-04,NFR,,Never publish grades private documents credentials or private photos,high,2
+NFR-05,NFR,,Use HTTPS on production and no remote insecure assets or secret keys,high,2
+NFR-06,NFR,,Initial website assets excluding optional portrait total less than 500KB,high,2
+NFR-07,NFR,,Keep translations separate from rendering; no runtime dependencies,high,2
+US-01,US,FR-01,As a visitor I want to switch between kk ru en without losing the current section so I can evaluate the portfolio.,high,1
+AC-01,AC,US-01,"Given the loaded portfolio, When I select each language, Then all content and metadata use that language and html lang matches.",high,1
+US-02,US,FR-02,As a visitor I want to show introduction and education including KBTU major and school so I can evaluate the portfolio.,high,1
+AC-02,AC,US-02,"Given the loaded portfolio, When I navigate to the relevant section, Then I can show introduction and education including KBTU major and school.",high,1
+US-03,US,FR-03,As a visitor I want to show completed subjects so I can evaluate the portfolio.,high,1
+AC-03,AC,US-03,"Given the loaded portfolio, When I navigate to the relevant section, Then I can show completed subjects.",high,1
+US-04,US,FR-04,As a visitor I want to show hobbies and activities so I can evaluate the portfolio.,high,1
+AC-04,AC,US-04,"Given the loaded portfolio, When I navigate to the relevant section, Then I can show hobbies and activities.",high,1
+US-05,US,FR-05,As a visitor I want to describe Extella and the email agent using confirmed claims so I can evaluate the portfolio.,high,1
+AC-05,AC,US-05,"Given the loaded portfolio, When I navigate to the relevant section, Then I can describe Extella and the email agent using confirmed claims.",high,1
+US-06,US,FR-06,As a visitor I want to show future study and internship plans so I can evaluate the portfolio.,high,1
+AC-06,AC,US-06,"Given the loaded portfolio, When I navigate to the relevant section, Then I can show future study and internship plans.",high,1
+US-07,US,FR-07,As a visitor I want to provide email and GitHub contact links so I can evaluate the portfolio.,high,1
+AC-07,AC,US-07,"Given the loaded portfolio, When I navigate to the relevant section, Then I can provide email and GitHub contact links.",high,1
+US-08,US,FR-08,As a visitor I want to show a privacy statement and navigate to all eight sections so I can evaluate the portfolio.,high,1
+AC-08,AC,US-08,"Given the loaded portfolio, When I navigate to the relevant section, Then I can show a privacy statement and navigate to all eight sections.",high,1
