@@ -1,0 +1,23 @@
+# TSIS #01 personal website
+
+## Student
+Карамурзанов Арсен · 24B031049 · Вторник 16:00–19:00 · ВТИПО, KBTU.
+
+## Links
+Repository: https://github.com/pleemeyfrrr18/tsis01-24B031049
+Public hosting: pending iteration 2 (InfinityFree HTTPS).
+
+## Scope
+Individual trilingual lo-fi portfolio. Iteration 1: requirements, design and local prototype. No authentication, backend, analytics or private content.
+
+## How to run
+Run `python -m http.server 8000 --directory src` from this directory and open http://localhost:8000 (local development only). No build or dependencies. Upload the contents of src/ to htdocs for deployment.
+Check JavaScript: `node --check src/app.js`.
+
+## Repository map
+src/: deployable site. docs/: working documentation and editable diagrams. ai/: actual exchange records. submission/: final deliverables, pending iteration 2.
+Acceptance: eight marked sections, complete kk/ru/en switching, keyboard navigation and responsive layout. See docs/requirements.csv. Human testing, teacher checkpoints and release are not yet completed.
+
+
+> This repository is public. Never commit passwords, tokens, test logins or private data.
+> Every hosting platform and public URL used in this project must work over HTTPS.
