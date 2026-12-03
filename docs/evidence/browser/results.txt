@@ -1,0 +1,17 @@
+Local Microsoft Edge (Chromium), headless. Not human testing, independent browser-engine compatibility or production HTTPS validation.
+T-01 PASS language: All dictionary bindings and metadata match selected locale
+T-02 PASS content: Name university major and school visible
+T-03 PASS content: Six completed subjects visible
+T-04 PASS content: Three hobbies visible
+T-05 PASS content: Extella and email project with integrations displayed
+T-06 PASS content: Internship direction and study destinations displayed
+T-07 PASS links: Correct mailto and HTTPS GitHub destinations
+T-08 PASS navigation: Eight sections and all anchor destinations exist
+T-09 PASS responsive: No horizontal overflow in nine combinations
+T-10 PASS accessibility: Skip link and language control work with keyboard
+T-11 PASS images: Portrait decoded with nonempty alt and dimensions
+T-12 PASS storage: Kazakh selection retained
+T-13 PASS failure: Falls back to Russian without crash
+T-14 PASS failure: Switching works without storage
+T-15 PASS assets: All assets HTTP 200; no insecure external resource URLs
+T-16 PASS runtime: No uncaught JavaScript errors
