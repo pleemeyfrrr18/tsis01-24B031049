@@ -5,6 +5,8 @@ function render(locale) {
   const text = CONTENT[locale];
   document.documentElement.lang = locale;
   document.title = text.title;
+  document.querySelector('.portrait img').alt = text.name;
+  document.querySelector('nav').setAttribute('aria-label', text.nav.join(' / '));
   document.querySelector('meta[name="description"]').content = text.description;
   document.querySelectorAll('[data-text]').forEach(el => { el.textContent = text[el.dataset.text]; });
   document.querySelectorAll('[data-list]').forEach(el => {

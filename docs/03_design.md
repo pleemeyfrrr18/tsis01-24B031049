@@ -5,7 +5,7 @@ Navigation: anchor links preserve document context. Language controls remain vis
 1. Buildless static site: simple deployment and small attack surface; no private areas or server processing.
 2. Single-page layout: fast exploration and shared language state; longer scrolling than separate pages.
 3. Dictionary rendering: translations separated from presentation; JavaScript required for switching, with meaningful RU fallback content in HTML.
-4. CSS night-window illustration: original lo-fi atmosphere without external assets; supplied portrait remains pending a local file.
+4. User-supplied portrait in metadata-free WebP: personal identity and matching night palette; adds 148 KB. Iteration 2 replaces the initial CSS illustration after the DNG became available.
 ## Visual direction
 Deep plum background, lavender typography accents, amber lighting, editorial headings, generous spacing, grid-based desktop layout collapsing on mobile. Reduced-motion preference respected.
 Sources: diagrams/sequence.mmd, components.mmd, sitemap.mmd and wireframes.svg. No third-party components.
