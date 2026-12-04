@@ -4,7 +4,7 @@
 Static personal portfolio for Arsen. Follow assignment structure. Do not invent claims, tests, teacher feedback or AI transcripts.
 
 ## Commands
-Preview: python -m http.server 8000 --directory src
+Preview: python serve.py (resolves src relative to the script, not the shell)
 Syntax check: node --check src/app.js
 
 ## Conventions

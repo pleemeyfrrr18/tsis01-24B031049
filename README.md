@@ -11,7 +11,7 @@ Public hosting: pending iteration 2 (InfinityFree HTTPS).
 Individual trilingual lo-fi portfolio. Iteration 1: requirements, design and local prototype. No authentication, backend, analytics or private content.
 
 ## How to run
-Run `python -m http.server 8000 --directory src` from this directory and open http://localhost:8000 (local development only). No build or dependencies. Upload the contents of src/ to htdocs for deployment.
+Run `python serve.py` from this directory and open http://localhost:8000/ (local development only). You can also pass the absolute path to serve.py from any directory: its website path does not depend on the shell working directory. Use `--port 8001` if another server occupies port 8000. Stop with Ctrl+C. No build or dependencies. Upload the contents of src/ to htdocs for deployment.
 Check JavaScript: `node --check src/app.js`.
 Browser regression suite: `python docs/evidence/browser-tests.py` (requires Python playwright and installed Microsoft Edge; creates a temporary loopback server, then shuts it down). Results: docs/tests.csv; screenshots: docs/evidence/browser/. Human scenarios: docs/manual-test-plan.md. Local tooling was installed outside this repository and is not a website dependency.
 
