@@ -7,7 +7,7 @@ Limitations: only one browser engine, no real phone, no complete accessibility a
 Iteration 1: node --check src/app.js and src/content.js passed. node docs/evidence/check-prototype.cjs passed: dictionary parity, nonempty content, text bindings, eight section markers and three language selectors. Source assets total 22,727 bytes. These are static checks, not browser acceptance results.
 
 ## Manual user testing
-External participant testing is pending. Use docs/manual-test-plan.md; fill actual observations after the session. Automated browser checks do not satisfy the separate-person requirement.
+The student supplied a manual session dated 2026-12-04 with participant B-01 and confirmed that the participant did not take part in development. Report: docs/evidence/manual-session-2026-12-04.md. Eleven checklist items were reported PASS; the twelfth (second-browser check, conversational step 11) was also reported PASS but lacks the browser identity and is not counted as verified compatibility evidence. Device: MacBook Air M5; Chrome version, OS version and test URL were not supplied. No screenshots were provided. These are participant-reported results, not checks observed by the coding assistant. Public-hosting validation remains pending.
 
 ## Defects and corrections
 T-02 initially failed because the test selected both the hero and footer name. Scoped its locator to main; rerun passed. Original failure retained in docs/evidence/browser/first-run.txt. This was a test defect, not missing website content.
