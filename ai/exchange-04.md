@@ -1,21 +1,50 @@
 ---
 id: 4
-date:
-tool:
-model:
+date: 2026-12-04
+tool: Codex
+model: not visible
 stage: debugging
 ---
 ## Prompt summary
+Diagnose and repair local HTTP 404.
 
 ## Exact prompt
+исправь ошибку на сайте:
+
+# Error response
+
+Error code: 404
+
+
+
+Message: File not found.
+
+
+
+Error code explanation: 404 - Nothing matches the given URI.
 
 ## Complete response
+Исправлено. Сервер использовал неверный путь к папке сайта. Добавил надёжный запуск и перезапустил сервер.
+
+**Открой http://localhost:8000/** и обнови страницу через **Ctrl+F5**. Проверено: страница, стили, скрипты и фото возвращают **200 OK**.
+
+В дальнейшем запускай из папки проекта:
+
+```powershell
+python serve.py
+```
+
+Исправление отправлено в GitHub.
 
 ## Output used
+serve.py resolves src from its own absolute path, independent of shell working directory. Updated README and AGENTS commands.
 
 ## Problems found
+404 reproduced while src/index.html existed. Process command inspected; original process working directory was not directly captured. Directory misconfiguration was the diagnosis supported by the successful restart.
 
 ## Changes made
+Added script-relative root, missing-index validation and occupied-port error; restarted the identified preview server and fetched page/resources successfully.
 
 ## Verification sources
+serve.py; README.md; AGENTS.md; commit ee79251. Tool output in conversation recorded HTTP 200 for /, styles.css, app.js, content.js and assets/arsen.webp; no separate persistent HTTP log was saved for that turn.
 
