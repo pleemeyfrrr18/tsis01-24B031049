@@ -18,7 +18,10 @@ function render(locale) {
     el.querySelector('h3').textContent = text.projectNames[i];
     el.querySelector('p').textContent = text.projectTexts[i];
   });
-  document.querySelectorAll('nav a').forEach((el, i) => { el.textContent = text.nav[i]; el.href = '#' + navIds[i]; });
+  document.querySelectorAll('nav a').forEach(el => {
+    const index = navIds.indexOf(el.hash.slice(1));
+    if (index !== -1) el.textContent = text.nav[index];
+  });
   document.querySelectorAll('[data-locale]').forEach(el => el.setAttribute('aria-pressed', String(el.dataset.locale === locale)));
   try { localStorage.setItem('portfolio-language', locale); } catch { /* Storage is optional. */ }
 }
@@ -26,3 +29,4 @@ document.querySelectorAll('[data-locale]').forEach(el => el.addEventListener('cl
 let initial = 'ru';
 try { initial = localStorage.getItem('portfolio-language') || initial; } catch { /* Use default. */ }
 render(initial);
+document.querySelectorAll('[data-locale]').forEach(el => { el.disabled = false; });

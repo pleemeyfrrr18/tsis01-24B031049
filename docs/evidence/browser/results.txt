@@ -15,3 +15,6 @@ T-13 PASS failure: Falls back to Russian without crash
 T-14 PASS failure: Switching works without storage
 T-15 PASS assets: All assets HTTP 200; no insecure external resource URLs
 T-16 PASS runtime: No uncaught JavaScript errors
+T-17 PASS regression: Contact destination and translation remain paired
+T-18 PASS failure: Russian fallback and notice visible; unavailable language controls disabled
+T-19 PASS evidence: Manual row preserved; foreign ID collision rejected

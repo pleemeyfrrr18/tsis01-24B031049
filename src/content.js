@@ -1,5 +1,6 @@
 const CONTENT = {
  ru: {
+ projectArtStudy:'конспекты / резюме / практика', projectArtMail:'письма / порядок / фокус',
  name:'Арсен Карамурзанов', title:'Арсен Карамурзанов — портфолио', description:'Студент KBTU: учебные AI-проекты, кибербезопасность и DevOps.', skip:'Перейти к содержанию', nav:['Обо мне','Образование','Проекты','Контакты'],
  eyebrow:'KBTU / ВТИПО', heading:'Учусь. Создаю. Исследую.', intro:'Я Арсен, студент KBTU. Меня интересует, как устроены системы — и как сделать их надёжнее. Изучаю кибербезопасность и DevOps, а идеи превращаю в учебные AI-проекты.', cta:'Мои проекты', note:'Талдыкорган · Казахстан',
  education:'Образование', school:'Лицей №5 имени Михаила Ломоносова, Талдыкорган.', university:'Казахстанско-Британский технический университет', major:'Вычислительная техника и программное обеспечение',
@@ -10,6 +11,7 @@ const CONTENT = {
  contact:'Давай на связи', contactText:'Открыт к обсуждению стажировок и учебных проектов.', email:'Написать письмо', privacy:'Приватность', privacyText:'Сайт не использует аналитику, cookies или формы сбора данных. Выбранный язык сохраняется только в вашем браузере. Ссылки на почту и GitHub открывают внешние сервисы с собственными правилами приватности.', footer:'Создан с вниманием к деталям.'
  },
  en: {
+ projectArtStudy:'notes / summary / practice', projectArtMail:'inbox / sort / focus',
  name:'Arsen Karamurzanov', title:'Arsen Karamurzanov — Portfolio', description:'KBTU student exploring AI projects, cybersecurity and DevOps.', skip:'Skip to content', nav:['About','Education','Projects','Contact'],
  eyebrow:'KBTU / Computer Engineering', heading:'Learn. Build. Explore.', intro:'I’m Arsen, a KBTU student. I’m curious about how systems work and how to make them more dependable. I explore cybersecurity and DevOps, turning ideas into student AI projects.', cta:'Explore my projects', note:'Taldykorgan · Kazakhstan',
  education:'Education', school:'Mikhail Lomonosov Lyceum No. 5, Taldykorgan.', university:'Kazakh-British Technical University', major:'Computer Engineering and Software',
@@ -20,6 +22,7 @@ const CONTENT = {
  contact:'Let’s connect', contactText:'Open to conversations about internships and student projects.', email:'Send an email', privacy:'Privacy', privacyText:'This site uses no analytics, cookies or data collection forms. Your selected language is saved only in your browser. Email and GitHub links open external services with their own privacy policies.', footer:'Made with attention to detail.'
  },
  kk: {
+ projectArtStudy:'конспект / түйін / жаттығу', projectArtMail:'хаттар / реттеу / зейін',
  name:'Арсен Карамурзанов', title:'Арсен Карамурзанов — портфолио', description:'ҚБТУ студенті: оқу AI-жобалары, киберқауіпсіздік және DevOps.', skip:'Мазмұнға өту', nav:['Мен туралы','Білім','Жобалар','Байланыс'],
  eyebrow:'ҚБТУ / Есептеу техникасы', heading:'Үйренемін. Жасаймын. Зерттеймін.', intro:'Мен Арсенмін, ҚБТУ студентімін. Жүйелердің қалай жұмыс істейтінін және олардың сенімділігін қалай арттыруға болатынын зерттеймін. Киберқауіпсіздік пен DevOps-қа қызығамын, идеяларымды оқу AI-жобаларына айналдырамын.', cta:'Жобаларымды көру', note:'Талдықорған · Қазақстан',
  education:'Білім', school:'Михаил Ломоносов атындағы №5 лицей, Талдықорған.', university:'Қазақстан-Британ техникалық университеті', major:'Есептеу техникасы және бағдарламалық қамтамасыз ету',

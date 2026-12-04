@@ -1,5 +1,6 @@
 """Run from repository root. Requires playwright and installed Microsoft Edge."""
 import csv
+from merge_test_results import save_results
 import threading
 from functools import partial
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
@@ -94,10 +95,43 @@ try:
         require(not page.locator('[src^="http://"],[href^="http://"]').count(),'Insecure remote assets')
     test('','assets','Fetch local assets and inspect resource URLs','All assets HTTP 200; no insecure external resource URLs',assets)
     test('','runtime','Collect browser page errors during checks','No uncaught JavaScript errors',lambda: require(not errors,str(errors)))
+    def reordered_navigation():
+        page.evaluate("const nav=document.querySelector('nav');nav.prepend(nav.lastElementChild)")
+        page.get_by_test_id('lang-en').click()
+        first = page.locator('nav a').first
+        require(first.get_attribute('href') == '#contact' and first.inner_text() == 'Contact', 'Reordered link changed meaning')
+        page.reload()
+    test('AC-08','regression','Move contact link first and switch language','Contact destination and translation remain paired',reordered_navigation)
+    def no_javascript():
+        context = browser.new_context(java_script_enabled=False)
+        p = context.new_page(); p.goto(url)
+        require(p.locator('noscript').is_visible(), 'No fallback notice')
+        require(p.locator('[data-locale]:disabled').count()==3, 'Inactive language buttons misleading')
+        require(p.locator('#education').is_visible(), 'Missing fallback content')
+        context.close()
+    test('','failure','Open with JavaScript disabled','Russian fallback and notice visible; unavailable language controls disabled',no_javascript)
+    def preserve_manual():
+        import tempfile
+        from merge_test_results import FIELDS
+        with tempfile.TemporaryDirectory(dir='docs/evidence') as directory:
+            path=Path(directory)/'tests.csv'
+            manual=['M-01','AC-01','manual','step','expected','observed','PASS',today,'human-session.md','']
+            with path.open('w',encoding='utf-8',newline='') as f:
+                w=csv.writer(f);w.writerow(FIELDS);w.writerow(manual)
+            save_results(path, results[:1])
+            with path.open(encoding='utf-8',newline='') as f:
+                rows=list(csv.reader(f))
+            require(manual in rows and results[0] in rows, 'Manual row not preserved')
+            try:
+                save_results(path,[['M-01']+results[0][1:]])
+            except ValueError:
+                pass
+            else:
+                raise AssertionError('Foreign test ID collision not rejected')
+    test('','evidence','Merge automated results with a temporary synthetic manual row','Manual row preserved; foreign ID collision rejected',preserve_manual)
     browser.close()
 finally:
  server.shutdown();server.server_close()
-with open('docs/tests.csv','w',newline='',encoding='utf-8') as f:
-    w=csv.writer(f);w.writerow(['test_id','ac_id','category','steps','expected','actual','result','date','evidence','fix']);w.writerows(results)
+save_results(Path('docs/tests.csv'), results)
 (evidence/'results.txt').write_text('Local Microsoft Edge (Chromium), headless. Not human testing, independent browser-engine compatibility or production HTTPS validation.\n'+'\n'.join(f'{r[0]} {r[6]} {r[2]}: {r[5]}' for r in results),encoding='utf-8')
 if any(r[6]=='FAIL' for r in results): raise SystemExit(1)
