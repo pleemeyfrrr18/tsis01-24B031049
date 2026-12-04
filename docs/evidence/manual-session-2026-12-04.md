@@ -3,9 +3,10 @@
 Source: results supplied by the student in conversation, not observed directly by the coding assistant. Participant is identified as B-01 in the public repository; full name was supplied privately. The student explicitly confirmed that the participant did not take part in development.
 
 Device: MacBook Air M5 (as reported).
-OS: macOS; version not supplied (OS family inferred from the device, not independently verified).
-Browser: Chrome; version not supplied.
-Test URL: not supplied. This report does not establish production deployment or HTTPS verification.
+OS: macOS Sequoia 15, version 15.8.3 (subsequently supplied by student; not independently verified).
+Browser: Chrome 158.0.8127.108 (subsequently supplied by student; not independently verified).
+Planned post-deployment URL: https://tsis1-karamurzanov-arsen.infinityfree.io/
+Status: participant testing was deferred until deployment in the subsequent conversation. The original reported PASS entries below are retained as historical statements, not confirmed completed tests. Supplying environment details does not confirm a new test run; actual post-deployment results/date still required.
 Languages understood: Kazakh, Russian and English, as reported.
 
 The numbering below follows the 12-step checklist sent in conversation, not the separate manual-test-plan.md numbering.
@@ -31,4 +32,4 @@ The participant reported that everything was understandable. Suggested improveme
 ## Decisions
 Project links: useful enhancement, pending exact URLs from the owner and verification that repositories are public and contain no private material.
 Additional photos: optional future enhancement, pending selected files and permission for identifiable third parties. Not required for the current release.
-No functional defect was reported. No corrections or retesting are claimed for this session. Missing browser/OS versions and URL are explicitly recorded rather than invented.
+No functional defect was originally reported. No participant retest is claimed. Environment details and target URL have now been supplied; completion of the hosted session and second-browser identity remain unconfirmed.

@@ -7,6 +7,7 @@ Limitations: only one browser engine, no real phone, no complete accessibility a
 Iteration 1: node --check src/app.js and src/content.js passed. node docs/evidence/check-prototype.cjs passed: dictionary parity, nonempty content, text bindings, eight section markers and three language selectors. Source assets total 22,727 bytes. These are static checks, not browser acceptance results.
 
 ## Manual user testing
+Current status (2026-12-04): the student subsequently deferred this session until deployment. Earlier reported PASS values below are historical, not confirmed participant completion. Environment now supplied: macOS Sequoia 15.8.3 and Chrome 158.0.8127.108. Target URL is recorded in docs/06_deployment.md. Await actual hosted session confirmation and results. Separate automated hosted checks passed; see docs/evidence/hosted/results.json.
 The student supplied a manual session dated 2026-12-04 with participant B-01 and confirmed that the participant did not take part in development. Report: docs/evidence/manual-session-2026-12-04.md. Eleven checklist items were reported PASS; the twelfth (second-browser check, conversational step 11) was also reported PASS but lacks the browser identity and is not counted as verified compatibility evidence. Device: MacBook Air M5; Chrome version, OS version and test URL were not supplied. No screenshots were provided. These are participant-reported results, not checks observed by the coding assistant. Public-hosting validation remains pending.
 
 ## Defects and corrections

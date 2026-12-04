@@ -5,7 +5,7 @@
 
 ## Links
 Repository: https://github.com/pleemeyfrrr18/tsis01-24B031049
-Public hosting: pending iteration 2 (InfinityFree HTTPS).
+Public hosting: https://tsis1-karamurzanov-arsen.infinityfree.io/ (InfinityFree HTTPS).
 
 ## Scope
 Individual trilingual lo-fi portfolio. Iteration 1: requirements, design and local prototype. No authentication, backend, analytics or private content.

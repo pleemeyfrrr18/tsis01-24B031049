@@ -2,7 +2,7 @@
   "student_id": "24B031049",
   "full_name": "Карамурзанов Арсен",
   "group": "Вторник 16:00–19:00",
-  "site_url": "https://",
+  "site_url": "https://tsis1-karamurzanov-arsen.infinityfree.io/",
   "repo_url": "https://github.com/pleemeyfrrr18/tsis01-24B031049",
   "release_tag": "v1.0",
   "vibe_platform": "Codex",
@@ -14,6 +14,6 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Iteration 1 prototype; hosting, human testing and final submission pending"
+    "Hosted browser checks passed; post-deployment participant results, final review and submission package pending"
   ]
 }

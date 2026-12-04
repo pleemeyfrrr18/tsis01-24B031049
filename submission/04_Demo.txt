@@ -1,4 +1,4 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+URL: https://tsis1-karamurzanov-arsen.infinityfree.io/
+Commit: pending final v1.0 release
+Test credentials: not required
+Known limitations: final review, participant retest and submission package pending.

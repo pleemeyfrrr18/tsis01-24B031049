@@ -1,0 +1,17 @@
+{
+  "url": "https://tsis1-karamurzanov-arsen.infinityfree.io/",
+  "browser": "Microsoft Edge / Chromium",
+  "checks": [
+    "PASS 1440px kk: language, overflow, portrait",
+    "PASS 1440px ru: language, overflow, portrait",
+    "PASS 1440px en: language, overflow, portrait",
+    "PASS 375px kk: language, overflow, portrait",
+    "PASS 375px ru: language, overflow, portrait",
+    "PASS 375px en: language, overflow, portrait",
+    "PASS eight sections, internal link targets, no insecure resource attributes or uncaught JS errors"
+  ],
+  "errors": [],
+  "final_url": "https://tsis1-karamurzanov-arsen.infinityfree.io/?i=1",
+  "title": "Арсен Карамурзанов — портфолио",
+  "status": "PASS"
+}
