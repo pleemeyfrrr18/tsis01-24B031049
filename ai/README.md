@@ -8,7 +8,7 @@ This journal follows the course template: tool and stage metadata, prompt summar
 | exchange-02.md | Implementation | Completed: first iteration and prototype |
 | exchange-03.md | Testing | Completed: portrait, automated tests and manual scenarios |
 | exchange-04.md | Debugging | Completed: local 404 and preview launcher |
-| exchange-05.md | Refactoring | A separate real interaction is still required |
+| exchange-05.md | Refactoring | Completed: extract focused rendering functions and verify behavior |
 | exchange-06.md | Review | Completed: findings, fixes and decisions |
 
 The main records are in English. Prompts and responses translated from Russian are explicitly labeled; verbatim source records remain in originals/ because the assignment requires exact evidence. Translations do not replace or alter the original conversations. Dates come from the conversation context. The model identifier was not visible and has not been invented.
@@ -17,4 +17,4 @@ Complete response means the full final user-facing answer for the selected turn.
 
 Evaluation sections were prepared with Codex from actual changes and checks. The student must review them before submission. Permission to publish the prepared excerpts was received on 2026-12-06.
 
-Five records are complete. The separate refactoring interaction and final 03_AI_Evidence.pdf remain unfinished. Cleanup inside another interaction is not counted as a separate sixth exchange.
+All six lifecycle records are populated from real interactions. The dedicated refactoring was performed on 2026-12-06, after the code review; record numbers group stages rather than imply strict chronology. The final 03_AI_Evidence.pdf still needs to be assembled. Cleanup inside earlier interactions is not counted as an additional exchange.

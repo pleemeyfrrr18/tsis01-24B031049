@@ -1,5 +1,6 @@
 # Design
 Single-page static HTML/CSS/JavaScript. content.js contains three parallel dictionaries; app.js renders text using textContent and native DOM elements. styles.css owns appearance. No backend or build pipeline; src maps directly to InfinityFree htdocs.
+After the 2026-12-06 refactoring, render validates the locale and delegates to updateMetadata, updateText, updateLists, updateProjects, updateNavigation, updateLanguageControls and saveLanguage. Initialization retains guarded preference loading, event binding and language-button activation. These are JavaScript functions, not classes.
 Navigation: anchor links preserve document context. Language controls remain visible on mobile; no hidden menu required. Switching updates html lang, title, description, content and button state without changing the URL hash. Preference stored in localStorage with guarded access; RU is fallback.
 ## Decisions and trade-offs
 1. Buildless static site: simple deployment and small attack surface; no private areas or server processing.

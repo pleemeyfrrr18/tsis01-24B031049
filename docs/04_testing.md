@@ -1,6 +1,7 @@
 # Testing, security and quality
 
 ## Automated checks
+2026-12-06 refactoring regression: 19/19 local Edge tests passed after extracting focused rendering functions from render. Existing 12 participant-reported M-* rows were preserved. JavaScript syntax, dictionary/marker checks and diff whitespace validation passed. This run does not establish deployment of the refactored app.js or a new human session.
 2026-12-04 code review regression: 19/19 local Edge tests passed. Added reordered-navigation, JavaScript-disabled and evidence-merge tests. Results in docs/tests.csv now reflect this local run; hosted evidence remains from the previous uploaded version. Runner preserves rows owned by other evidence sources.
 Iteration 2: 16 browser tests passed in local headless Microsoft Edge (Chromium). Executable: docs/evidence/browser-tests.py; actual dated results: docs/tests.csv and docs/evidence/browser/results.txt. Every AC-01–08 is referenced. Content checks verify presence, not independent truth or translation quality.
 Coverage: language text/metadata, content sections, contact destinations, internal anchors, nine width/language combinations (375/768/1440 px), keyboard skip/language control, photo loading, preference persistence, invalid locale fallback, blocked storage, local asset responses and uncaught JS errors. Screenshots desktop.png and mobile.png were visually inspected.
