@@ -1,7 +1,18 @@
-# Provenance and completion status
+# AI Evidence
 
-Transcribed from the conversation available to Codex on 2026-12-04. Complete response means the full final user-facing answer for the selected turn; intermediate commentary, tool calls and code patches require a client transcript export and are not claimed to be included here. Exact prompts exclude IDE/environment wrappers.
+Журнал составлен по реальной переписке с Codex. Структура каждой записи соответствует шаблону преподавателя: сведения об инструменте и этапе, краткое описание запроса, точный запрос, полный финальный ответ, использованный результат, проблемы, изменения и источники проверки.
 
-Dates derive from the conversation date context. Model identifier was not visible. Evaluations below transcripts are retrospective AI-assisted analysis, not invented student testimony; the student must review them.
+| Файл | Этап | Статус |
+|---|---|---|
+| exchange-01.md | Planning | Заполнен: назначение проекта и границы решения |
+| exchange-02.md | Implementation | Заполнен: первая итерация и прототип |
+| exchange-03.md | Testing | Заполнен: фото, автоматические тесты и ручной сценарий |
+| exchange-04.md | Debugging | Заполнен: ошибка 404 и исправление запуска |
+| exchange-05.md | Refactoring | Требуется отдельное реальное взаимодействие |
+| exchange-06.md | Review | Заполнен: проверка кода, исправления и решения |
 
-Records 01–04 and 06 are populated from actual exchanges. Record 05 (dedicated refactoring) remains pending. Bundled cleanup is not duplicated as an independent exchange. Six complete lifecycle exchanges and the final PDF are not yet finished. Do not invent missing responses or claim teacher approvals.
+Даты взяты из контекста переписки. Точное название модели не отображалось и не придумано. Раздел Complete response содержит полный финальный ответ выбранного сообщения, но не промежуточные комментарии и журналы инструментов. Исходники и результаты проверок указаны отдельно. Для полного технического транскрипта нужен экспорт сессии.
+
+Разделы оценки результата оформлены с помощью Codex по фактическим изменениям и проверкам. Перед сдачей студент должен прочитать их и подтвердить выводы. Разрешение на публикацию подготовленных выдержек в публичном репозитории получено 06.12.2026.
+
+Пять записей заполнены; отдельный рефакторинг и итоговый 03_AI_Evidence.pdf ещё не завершены. Исправления, выполненные внутри review, не выдаются за отдельный шестой разговор.
