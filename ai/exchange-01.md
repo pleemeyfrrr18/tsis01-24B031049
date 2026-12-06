@@ -9,38 +9,42 @@ stage: planning
 Clarify the engineering purpose of the assignment and scope the solution.
 
 ## Exact prompt
-в чем вообще суть данного проекта и какие нвыки он оценивает? Ведь это простой одностраничный сайт
+English translation; the verbatim original is in [original record](originals/exchange-01.md).
+
+What is the purpose of this project and what skills does it assess? It is just a simple one-page website.
 
 ## Complete response
-Да, технически это может быть простой одностраничный сайт. **Суть задания — показать, что ты умеешь пройти полный цикл разработки и контролировать работу ИИ**, а не создать сложное приложение.
+English translation of the complete final answer, not a newly generated historical response.
 
-Сайт здесь — небольшой продукт, на котором преподаватель проверяет навыки Software Engineering:
+Yes, technically it can be a simple one-page website. **The purpose of the assignment is to demonstrate the full development lifecycle and your ability to supervise AI output**, rather than build a complicated application.
 
-| Навык | Как ты его показываешь |
+The website is a small product through which the teacher assesses Software Engineering skills:
+
+| Skill | How it is demonstrated |
 |---|---|
-| **Анализ требований** | Определяешь аудиторию, функции, ограничения и проверяемые критерии готовности |
-| **Планирование** | Делишь работу минимум на две итерации, расставляешь приоритеты, учитываешь замечания |
-| **Проектирование** | Создаёшь макеты и UML, объясняешь архитектуру и компромиссы решений |
-| **Работа с ИИ** | Даёшь точный контекст, проверяешь результат, исправляешь ошибки и обоснованно отклоняешь предложения |
-| **Качество реализации** | Пишешь понятный код, обеспечиваешь три языка, адаптивность и доступность |
-| **Тестирование** | Связываешь требования с тестами, фиксируешь реальные дефекты и проверяешь исправления |
-| **Безопасность и этика** | Не раскрываешь приватные данные и секреты, учитываешь лицензии и достоверность контента |
-| **Git и выпуск продукта** | Ведёшь историю изменений, публикуешь сайт, фиксируешь конкретный релиз |
-| **Техническая коммуникация** | Документируешь решения и можешь объяснить их на защите |
+| **Requirements analysis** | Define the audience, features, constraints and verifiable completion criteria |
+| **Planning** | Divide work into at least two iterations, prioritize tasks and incorporate feedback |
+| **Design** | Produce wireframes and UML; explain architecture and trade-offs |
+| **Working with AI** | Provide precise context, verify results, correct errors and justify rejected suggestions |
+| **Implementation quality** | Write understandable code and provide three languages, responsiveness and accessibility |
+| **Testing** | Link requirements to tests, record real defects and verify fixes |
+| **Security and ethics** | Protect private data and secrets; consider licenses and content accuracy |
+| **Git and release management** | Maintain change history, publish the site and identify a specific release |
+| **Technical communication** | Document decisions and explain them during the demonstration |
 
-Например, кнопка **RU** сама по себе — простая функция. Но инженерный подход требует:
+For example, a **RU** button is a simple feature. However, an engineering approach requires you to:
 
-1. Описать, что именно должно переводиться.
-2. Спроектировать хранение переводов.
-3. Реализовать переключение текста, метаданных и `html lang`.
-4. Проверить его на телефоне и опубликованном сайте.
-5. Зафиксировать результат теста и исправить обнаруженные проблемы.
+1. Define exactly what must be translated.
+2. Design translation storage.
+3. Implement switching of text, metadata and `html lang`.
+4. Check it on a phone and on the hosted site.
+5. Record the test result and fix discovered problems.
 
-Именно эта **связь между требованием, решением и доказательством работоспособности** составляет основную учебную ценность задания.
+This **connection between a requirement, a decision and evidence that it works** is the main educational value of the assignment.
 
-Поэтому добавлять backend, базу данных или авторизацию ради сложности необязательно. **Обоснованно выбрать простую архитектуру — тоже инженерный навык.** Для твоего проекта уровень будет определяться качеством исполнения и пониманием решений: ты должен суметь объяснить, как всё устроено, что сделал ИИ, что проверил ты и какие ограничения остались.
+Adding a backend, database or authentication merely to increase complexity is unnecessary. **Choosing a simple architecture for a justified reason is an engineering skill.** The quality of your project depends on implementation quality and understanding: you should explain how it works, what AI produced, what you verified and which limitations remain.
 
-В самом задании это сформулировано прямо: сайт без проверяемых доказательств инженерного процесса считается незавершённой работой.
+The assignment explicitly states that a website without verifiable engineering evidence is incomplete.
 
 ## Output used
 Static single-page scope without backend or authentication; engineering documentation treated as a separate deliverable.

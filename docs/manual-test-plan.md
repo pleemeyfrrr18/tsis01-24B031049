@@ -1,25 +1,25 @@
-# Ручное тестирование — ещё не выполнено
+# Manual test plan
 
-Этот план не является результатом проверки. Пригласите одного человека, который не разрабатывал сайт. Достаточно 10–15 минут. Записывайте фактические наблюдения; не подсказывайте маршрут заранее.
+This checklist is a reusable plan, not evidence that a session has occurred. Invite someone who did not develop the site. Allow 10-15 minutes and record observations without directing their navigation.
 
-Участник (можно псевдоним): ___ Дата: ___ Устройство/ОС: ___ Браузер и версия: ___ URL: ___
+Participant or pseudonym: ___ Date: ___ Device/OS: ___ Browser/version: ___ URL: ___
 
-| ID | Задание | Ожидаемый результат | Связь |
+| ID | Task | Expected result | Traceability |
 |---|---|---|---|
-| M-01 | Узнать, кто автор, где он учится и какую школу окончил | Найдены имя, KBTU, специальность и школа | AC-02 |
-| M-02 | Переключить KK → RU → EN, прочитать меню, заголовки, проекты и приватность | Смысл понятен, нет пропущенных переводов; казахские символы корректны | AC-01 |
-| M-03 | Найти пройденные дисциплины и связанный учебный проект | Шесть предметов и описание проекта | AC-03 |
-| M-04 | Найти увлечения автора | Футбол, кэмпинг, лыжи | AC-04 |
-| M-05 | Своими словами объяснить назначение двух проектов | Понятно различие учебного помощника и сортировщика сообщений | AC-05 |
-| M-06 | Узнать желаемое направление стажировки и дальнейшей учёбы | Найдены планы, без неподтверждённых обещаний | AC-06 |
-| M-07 | Открыть контактную ссылку и GitHub, не отправляя письмо | Корректный адрес в почтовом клиенте; профиль GitHub доступен | AC-07 |
-| M-08 | Найти все разделы и прочитать условия приватности | Навигация понятна; нет тупиков | AC-08 |
-| M-09 | Повторить действия на телефоне, повернуть экран | Нет горизонтального скролла и перекрытий, текст читается | NFR-01 |
-| M-10 | Пройти страницу клавишами Tab/Shift+Tab/Enter | Видно фокус; ссылки и языки доступны, нет ловушек | NFR-02 |
-| M-11 | Увеличить масштаб до 200%; проверить в другом браузере | Содержимое доступно, управление работает | NFR-01/03 |
-| M-12 | Проверить фото и достоверность описаний вместе с Арсеном | Фото корректно; факты и переводы подтверждены владельцем | NFR-04 |
+| M-01 | Identify the author, university and previous school | Name, KBTU, major and school found | AC-02 |
+| M-02 | Switch KK / RU / EN and read menus, headings, projects and privacy | Complete understandable translations and correct Kazakh characters | AC-01 |
+| M-03 | Find completed subjects and the related course project | Six subjects and project description found | AC-03 |
+| M-04 | Find hobbies | Football, camping and skiing found | AC-04 |
+| M-05 | Explain the purpose of both projects | Study assistant distinguished from message sorter | AC-05 |
+| M-06 | Find internship and further-study plans | Plans understandable without unsupported claims | AC-06 |
+| M-07 | Open email and GitHub links without sending a message | Correct email recipient and accessible profile | AC-07 |
+| M-08 | Find every section and read the privacy statement | Understandable navigation without dead ends | AC-08 |
+| M-09 | Repeat on a phone and rotate the screen | Readable content without overflow or overlap | NFR-01 |
+| M-10 | Navigate with Tab, Shift+Tab and Enter | Visible focus, usable links and language controls, no traps | NFR-02 |
+| M-11 | Zoom to 200 percent and try another browser | Content and controls remain accessible | NFR-01/03 |
+| M-12 | Check the portrait and descriptions with Arsen | Owner confirms image, facts and translations | NFR-04 |
 
-Для каждого шага записать: фактический результат, PASS/FAIL, проблему, доказательство и исправление. Только после выполнения переносить результаты в tests.csv с новыми ID (не перезаписывать автоматические тесты).
+Record actual results, PASS/FAIL, defects, evidence and fixes. Add results to tests.csv only after execution, with unique IDs that do not overwrite existing tests. This plan's task numbering differs from the conversational checklist used for the recorded participant session; follow the session report when interpreting its rows.
 
-## После публикации — отдельный обязательный прогон
-Проверить публичный HTTPS URL, сертификат, отсутствие mixed content, загрузку фото/CSS/JS, все языки, контакты и мобильный экран. Повторить M-01–M-11 на хостинге. Сейчас сайт ещё не опубликован; эти проверки не выполнены.
+## Hosted-site checks
+Check the public HTTPS address, certificate, mixed content, photo/CSS/JS loading, languages, contacts and mobile layout. Repeat relevant tasks on the hosted version. Completed evidence and any limitations are recorded in 04_testing.md and 06_deployment.md, not inferred from this plan.

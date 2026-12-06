@@ -1,7 +1,7 @@
 # AI workflow and agentic review
 
 ## Context given to the agent
-Review performed by Codex on 2026-12-04, requested by the student: «провели code review самостоятельно». Context: source HTML/CSS/JS, course acceptance requirements, browser runner, submission metadata, design and existing evidence. Model name not visible. Decisions below are the reviewing agent's implementation decisions, not claimed student verification. Student should review them before submission.
+Review performed by Codex on 2026-12-04, requested by the student: "Conduct the code review independently" (English translation). Context: source HTML/CSS/JS, course acceptance requirements, browser runner, submission metadata, design and existing evidence. Model name not visible. Decisions below are the reviewing agent's implementation decisions, not claimed student verification. Student should review them before submission.
 
 Scope: static source, failure handling, keyboard basics, multilingual bindings, evidence preservation and maintainability. No backend/authentication exists. No claim of penetration testing, full WCAG compliance or Firefox execution by the agent. Existing public email is explicitly authorized.
 

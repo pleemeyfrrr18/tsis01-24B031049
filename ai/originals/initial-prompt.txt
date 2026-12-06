@@ -1,0 +1,3 @@
+начни **Итерация 1 — требования, дизайн и рабочий прототип**  
+
+This is the exact initiating message for this implementation turn. The requirements and biographical context were supplied in the preceding conversation. This file does not claim to reproduce that entire conversation.

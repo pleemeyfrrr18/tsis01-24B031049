@@ -1,18 +1,20 @@
 # AI Evidence
 
-Журнал составлен по реальной переписке с Codex. Структура каждой записи соответствует шаблону преподавателя: сведения об инструменте и этапе, краткое описание запроса, точный запрос, полный финальный ответ, использованный результат, проблемы, изменения и источники проверки.
+This journal follows the course template: tool and stage metadata, prompt summary, exact prompt, complete response, output used, problems found, changes made and verification sources.
 
-| Файл | Этап | Статус |
+| File | Stage | Status |
 |---|---|---|
-| exchange-01.md | Planning | Заполнен: назначение проекта и границы решения |
-| exchange-02.md | Implementation | Заполнен: первая итерация и прототип |
-| exchange-03.md | Testing | Заполнен: фото, автоматические тесты и ручной сценарий |
-| exchange-04.md | Debugging | Заполнен: ошибка 404 и исправление запуска |
-| exchange-05.md | Refactoring | Требуется отдельное реальное взаимодействие |
-| exchange-06.md | Review | Заполнен: проверка кода, исправления и решения |
+| exchange-01.md | Planning | Completed: assignment purpose and scope |
+| exchange-02.md | Implementation | Completed: first iteration and prototype |
+| exchange-03.md | Testing | Completed: portrait, automated tests and manual scenarios |
+| exchange-04.md | Debugging | Completed: local 404 and preview launcher |
+| exchange-05.md | Refactoring | A separate real interaction is still required |
+| exchange-06.md | Review | Completed: findings, fixes and decisions |
 
-Даты взяты из контекста переписки. Точное название модели не отображалось и не придумано. Раздел Complete response содержит полный финальный ответ выбранного сообщения, но не промежуточные комментарии и журналы инструментов. Исходники и результаты проверок указаны отдельно. Для полного технического транскрипта нужен экспорт сессии.
+The main records are in English. Prompts and responses translated from Russian are explicitly labeled; verbatim source records remain in originals/ because the assignment requires exact evidence. Translations do not replace or alter the original conversations. Dates come from the conversation context. The model identifier was not visible and has not been invented.
 
-Разделы оценки результата оформлены с помощью Codex по фактическим изменениям и проверкам. Перед сдачей студент должен прочитать их и подтвердить выводы. Разрешение на публикацию подготовленных выдержек в публичном репозитории получено 06.12.2026.
+Complete response means the full final user-facing answer for the selected turn. Intermediate commentary and tool logs are not included; a full technical transcript requires a session export. Generated source and test evidence are referenced separately.
 
-Пять записей заполнены; отдельный рефакторинг и итоговый 03_AI_Evidence.pdf ещё не завершены. Исправления, выполненные внутри review, не выдаются за отдельный шестой разговор.
+Evaluation sections were prepared with Codex from actual changes and checks. The student must review them before submission. Permission to publish the prepared excerpts was received on 2026-12-06.
+
+Five records are complete. The separate refactoring interaction and final 03_AI_Evidence.pdf remain unfinished. Cleanup inside another interaction is not counted as a separate sixth exchange.

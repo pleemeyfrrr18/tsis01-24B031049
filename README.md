@@ -1,7 +1,7 @@
 # TSIS #01 personal website
 
 ## Student
-Карамурзанов Арсен · 24B031049 · Вторник 16:00–19:00 · ВТИПО, KBTU.
+Arsen Karamurzanov · 24B031049 · Tue, 16 - 19 · Computer Engineering and Software, KBTU.
 
 ## Links
 Repository: https://github.com/pleemeyfrrr18/tsis01-24B031049

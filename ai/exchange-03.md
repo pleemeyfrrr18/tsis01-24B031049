@@ -9,20 +9,24 @@ stage: testing
 Start iteration 2, integrate portrait and prepare tests.
 
 ## Exact prompt
-начни итерацию 2, добавь фото и подготовь тесты
+English translation; the verbatim original is in [original record](originals/exchange-03.md).
+
+Start iteration 2, add the photo and prepare tests.
 
 ## Complete response
-Фото добавлено, тесты подготовлены и изменения **запушены в [GitHub](https://github.com/pleemeyfrrr18/tsis01-24B031049)**.
+English translation of the complete final answer, not a newly generated historical response.
 
-- Фото преобразовано в WebP — **148 КБ**, без EXIF/XMP. Исходный DNG не опубликован.
-- **16 браузерных тестов прошли** в Edge: языки, разделы, ссылки, клавиатура, загрузка фото и обработка ошибок хранения.
-- На ширинах **375, 768 и 1440 px** горизонтального переполнения нет.
-- Сохранены результаты и скриншоты.
-- Подготовлен [план ручного тестирования](https://github.com/pleemeyfrrr18/tsis01-24B031049/blob/main/docs/manual-test-plan.md) для другого человека.
+The photo has been added, tests prepared and changes **pushed to [GitHub](https://github.com/pleemeyfrrr18/tsis01-24B031049)**.
 
-**Твой следующий шаг:** посмотреть сайт, проверить тексты и пройти подготовленный сценарий с одним участником. Автоматические проверки это требование не заменяют.
+- The photo was converted to WebP: **148 KB**, without EXIF/XMP. The original DNG was not published.
+- **16 browser tests passed** in Edge: languages, sections, links, keyboard interaction, photo loading and storage failure handling.
+- No horizontal overflow at **375, 768 or 1440 px**.
+- Results and screenshots were saved.
+- A [manual testing plan](https://github.com/pleemeyfrrr18/tsis01-24B031049/blob/main/docs/manual-test-plan.md) was prepared for another person.
 
-Итерация 2 ещё продолжается: остаются полноценный AI-review, проверка другого браузера, публикация на InfinityFree и итоговые материалы.
+**Your next step:** inspect the website, check its text and run the prepared scenario with one participant. Automated checks do not replace that requirement.
+
+Iteration 2 is still in progress: full AI review, another-browser testing, InfinityFree publication and final deliverables remain.
 
 ## Output used
 Portrait, browser runner, tests.csv, screenshots and participant checklist.

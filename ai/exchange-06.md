@@ -9,21 +9,25 @@ stage: review
 User requested independent code review. Reviewed source, acceptance criteria, test runner and design; implemented corrections and ran regression checks.
 
 ## Exact prompt
-провели code review самостоятельно
+English translation; the verbatim original is in [original record](originals/exchange-06.md).
+
+Conduct the code review independently.
 
 ## Complete response
-Провёл code review и исправил найденные проблемы:
+English translation of the complete final answer, not a newly generated historical response.
 
-- Повторный запуск тестов больше не удаляет ручные результаты из `tests.csv`.
-- Подписи карточек проектов переводятся на все три языка.
-- Перестановка ссылок меню больше не ломает их перевод и назначение.
-- Без JavaScript показывается пояснение, а неработающие кнопки языков отключены.
+I completed the code review and fixed the identified issues:
 
-**Все 19 тестов прошли.** Таблица review содержит 3 принятых решения, 1 скорректированное и 1 отклонённое с обоснованиями. Запись `ai/exchange-06.md` заполнена.
+- Rerunning tests no longer removes manual results from `tests.csv`.
+- Project card captions are translated into all three languages.
+- Reordering menu links no longer breaks their translations or destinations.
+- When JavaScript is unavailable, an explanation appears and nonfunctional language buttons are disabled.
 
-Остались замечания к UML и точности формулировки о cookies хостинга. Исправленные `index.html`, `app.js` и `content.js` нужно загрузить в `htdocs` на InfinityFree.
+**All 19 tests passed.** The review table contains three accepted decisions, one corrected decision and one rejected decision, with reasons. `ai/exchange-06.md` is complete.
 
-Изменения сохранены локально. Push не выполнял: разрешение на публикацию выдержек переписки после предыдущего отказа автоматической проверки ещё не получено.
+Findings concerning UML and the accuracy of the hosting-cookie statement remain open. Upload the updated `index.html`, `app.js` and `content.js` into `htdocs` on InfinityFree.
+
+Changes are saved locally. I did not push: permission to publish conversation excerpts after the previous automatic-review rejection has not yet been received.
 
 ## Output used
 Source fixes and review table R-01–R-05; regression checks T-17–T-19; skip target made programmatically focusable.
