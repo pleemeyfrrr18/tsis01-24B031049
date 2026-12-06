@@ -16,8 +16,11 @@ Check JavaScript: `node --check src/app.js`.
 Browser regression suite: `python docs/evidence/browser-tests.py` (requires Python playwright and installed Microsoft Edge; creates a temporary loopback server, then shuts it down). Results: docs/tests.csv; screenshots: docs/evidence/browser/. Human scenarios: docs/manual-test-plan.md. Local tooling was installed outside this repository and is not a website dependency.
 
 ## Repository map
-src/: deployable site. docs/: working documentation and editable diagrams. ai/: actual exchange records. submission/: final deliverables, pending iteration 2.
-Acceptance: eight marked sections, complete kk/ru/en switching, keyboard navigation and responsive layout. See docs/requirements.csv. Human testing, teacher checkpoints and release are not yet completed.
+src/: deployable site. docs/: working documentation and editable diagrams. ai/: actual exchange records. submission/: five assembled deliverables.
+Acceptance: eight marked sections, complete kk/ru/en switching, keyboard navigation and responsive layout. See docs/requirements.csv. Participant-reported tests are recorded separately from automated results; final release tagging remains pending.
+
+## Rebuild submission files
+Render docs/diagrams/*.puml with PlantUML (SVG and PNG). Then run `python tools/build_submission.py` with reportlab, python-pptx and Pillow installed. The build uses Windows Arial fonts and the retained screenshots. Diagram wireframes.png accompanies its editable SVG. Generated QA previews are ignored by Git. See docs/evidence/package-validation.md for validation and docs/submission-status.md for release steps.
 
 
 > This repository is public. Never commit passwords, tokens, test logins or private data.

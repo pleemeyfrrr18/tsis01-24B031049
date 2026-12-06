@@ -1,0 +1,35 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor #FFFFFF
+skinparam componentStyle uml2
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam componentBackgroundColor #F0EAF8
+skinparam componentBorderColor #5B4178
+top to bottom direction
+title Portfolio components and deployment
+node "InfinityFree hosting" {
+  artifact "htdocs/\nStatic deployment" as host
+}
+node "Visitor's browser" {
+  component "index.html\nSemantic page / DOM" as page
+  component "styles.css\nResponsive appearance" as css
+  component "content.js\nCONTENT: kk / ru / en" as content
+  component "app.js\nLanguage rendering" as app
+  artifact "assets/arsen.webp\nOptimized portrait" as image
+  database "localStorage\nportfolio-language" as storage
+  page --> css : uses
+  page --> image : displays
+  page --> content : loads before app.js
+  page --> app : loads / click events
+  app --> content : reads translations
+  app --> page : updates DOM and metadata
+  app --> storage : guarded read / write
+}
+host --> page : HTTPS delivery
+note bottom of app
+Procedural JavaScript functions, not classes.
+No backend, database server or authentication.
+end note
+@enduml

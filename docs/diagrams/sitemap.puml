@@ -1,0 +1,14 @@
+@startmindmap
+skinparam backgroundColor #FFFFFF
+skinparam defaultFontName Arial
+skinparam defaultFontSize 18
+* Portfolio (single page)
+** Introduction
+** Education
+** Subjects
+** Activities
+** Projects
+** Plans
+** Contact
+** Privacy
+@endmindmap

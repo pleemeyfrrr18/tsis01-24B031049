@@ -17,4 +17,4 @@ Complete response means the full final user-facing answer for the selected turn.
 
 Evaluation sections were prepared with Codex from actual changes and checks. The student must review them before submission. Permission to publish the prepared excerpts was received on 2026-12-06.
 
-All six lifecycle records are populated from real interactions. The dedicated refactoring was performed on 2026-12-06, after the code review; record numbers group stages rather than imply strict chronology. The final 03_AI_Evidence.pdf still needs to be assembled. Cleanup inside earlier interactions is not counted as an additional exchange.
+All six lifecycle records are populated from real interactions. The dedicated refactoring was performed on 2026-12-06, after the code review; record numbers group stages rather than imply strict chronology. submission/03_AI_Evidence.pdf is assembled from these records with original-language evidence in an appendix. Cleanup inside earlier interactions is not counted as an additional exchange.

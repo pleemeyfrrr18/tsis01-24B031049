@@ -1,11 +1,11 @@
-# Supervision checkpoints
+# Checkpoint materials
 
-Requirements, design and prototype materials prepared for review. No teacher checkpoint has taken place in this session.
+This index identifies artifacts for each supervision stage; it is not an approval or meeting record.
 
-| Checkpoint | Status | Feedback / changes |
-|---|---|---|
-|01 Requirements|Pending|Not received|
-|02 Design|Pending|Not received|
-|03 Prototype|Pending|Not received|
-|04 Quality|Iteration 2|Not performed|
-|05 Launch|Iteration 2|Not performed|
+| Stage | Materials |
+|---|---|
+| Requirements | 01_requirements.md; requirements.csv; 02_content_privacy.md |
+| Design | 03_design.md; diagrams/ |
+| Prototype | src/; README.md; AGENTS.md |
+| Quality | 04_testing.md; tests.csv; 05_ai_review.md |
+| Launch | 06_deployment.md; hosted screenshots; 07_reflection.md; submission/ |

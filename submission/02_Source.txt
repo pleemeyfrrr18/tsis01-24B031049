@@ -1,2 +1,6 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/pleemeyfrrr18/tsis01-24B031049
+Vibe platform: Codex (local repository workflow)
+Vibe platform project: no separately shareable platform project URL was generated; source is in the repository above.
+Source: src/ (upload its contents directly to htdocs)
+Editable UML: docs/diagrams/components.puml and docs/diagrams/sequence.puml
+Run locally: python serve.py

@@ -1,0 +1,35 @@
+@startuml
+skinparam backgroundColor #FFFFFF
+skinparam defaultFontName Arial
+skinparam defaultFontSize 16
+skinparam shadowing false
+title Language switching after refactoring
+actor Visitor
+participant "HTML controls / DOM" as DOM
+participant "app.js" as App
+participant "CONTENT dictionary" as Content
+database "localStorage" as Storage
+Visitor -> DOM : Select KK, RU or EN
+DOM -> App : click -> render(locale)
+activate App
+App -> App : Validate locale (fallback: ru)
+App -> Content : Read CONTENT[locale]
+Content --> App : Localized text
+App -> DOM : updateMetadata(locale, text)
+App -> DOM : updateText(text), updateLists(text)
+App -> DOM : updateProjects(text), updateNavigation(text)
+App -> DOM : updateLanguageControls(locale)
+App -> App : saveLanguage(locale)
+App -> Storage : setItem("portfolio-language", locale)
+alt Storage available
+  Storage --> App : Saved
+else Storage unavailable
+  Storage --> App : Exception
+  App -> App : Catch; retain rendered language
+end
+deactivate App
+note over DOM, App
+Current URL anchor is preserved.
+Language controls activate after initialization.
+end note
+@enduml

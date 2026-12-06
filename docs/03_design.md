@@ -9,4 +9,5 @@ Navigation: anchor links preserve document context. Language controls remain vis
 4. User-supplied portrait in metadata-free WebP: personal identity and matching night palette; adds 148 KB. Iteration 2 replaces the initial CSS illustration after the DNG became available.
 ## Visual direction
 Deep plum background, lavender typography accents, amber lighting, editorial headings, generous spacing, grid-based desktop layout collapsing on mobile. Reduced-motion preference respected.
-Sources: diagrams/sequence.mmd, components.mmd, sitemap.mmd and wireframes.svg. No third-party components.
+Editable UML sources: diagrams/sequence.puml and diagrams/components.puml. Generated SVG/PNG files share those basenames. The component diagram models actual files and browser storage rather than invented classes. The sequence diagram follows render and its extracted helpers, including storage failure handling.
+Sitemap: diagrams/sitemap.mmd (original map) and sitemap.puml (render source), with SVG/PNG exports. Desktop/mobile wireframes: diagrams/wireframes.svg (editable) and wireframes.png. PlantUML is a documentation build tool, not a site dependency.

@@ -14,6 +14,9 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Hosted browser checks passed; post-deployment participant results, final review and submission package pending"
+    "Exact deployed commit and final v1.0 SHA not yet confirmed",
+    "Participant results are reported evidence; Firefox version not supplied",
+    "No separate Codex project URL; local repository workflow",
+    "Hosting technical cookies require distinction from authored site code"
   ]
 }
